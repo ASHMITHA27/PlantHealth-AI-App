@@ -21,7 +21,7 @@ st.set_page_config(
 # =========================================================
 # FILE PATHS AND MODEL DETAILS
 # =========================================================
-MODEL_PATH = "model/planthealth_mobilenetv2_app.keras"
+MODEL_PATH = "planthealth_mobilenetv2_app.keras"
 CLASS_FILE = "class_names.json"
 HISTORY_FILE = "prediction_history.csv"
 
