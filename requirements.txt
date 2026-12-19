@@ -1,0 +1,5 @@
+tensorflow==2.18.0
+streamlit
+numpy<2
+pillow
+pandas

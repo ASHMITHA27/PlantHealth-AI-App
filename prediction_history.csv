@@ -1,0 +1,30 @@
+Image_Name,Predicted_Disease,Confidence,Date_Time
+sample image6.jpg,Orange___Haunglongbing_(Citrus_greening),66.3,2026-11-19 20:13:47
+sample image8.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,73.43,2026-11-19 20:56:01
+sample image9.jpg,Corn_(maize)___healthy,92.42,2026-11-19 20:56:48
+sample image10.jpg,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),93.52,2026-11-19 20:57:58
+sample image11.jpg,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),93.66,2026-11-19 20:58:41
+sample image6.jpg,Orange___Haunglongbing_(Citrus_greening),66.3,2026-11-20 13:36:24
+sample image11.jpg,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),93.66,2026-11-22 11:01:15
+WhatsApp Image 2026-11-25 at 12.33.12 PM.jpeg,Corn_(maize)___Northern_Leaf_Blight,35.84,2026-11-25 12:34:42
+WhatsApp Image 2026-11-25 at 12.34.28 PM.jpeg,Potato___Early_blight,45.44,2026-11-25 12:35:38
+sample image 20.png,Potato___Early_blight,47.68,2026-11-25 12:41:36
+sample image 20.png,Potato___Early_blight,47.68,2026-11-25 18:24:06
+WhatsApp Image 2026-11-25 at 12.33.12 PM.jpeg,Strawberry___Leaf_scorch,84.04,2026-11-25 21:05:16
+WhatsApp Image 2026-11-25 at 12.34.28 PM.jpeg,Squash___Powdery_mildew,58.09,2026-11-25 21:05:33
+potato disease image.jpg,Tomato___Early_blight,41.75,2026-11-25 21:06:23
+potato disease image.jpg,Tomato___Early_blight,41.75,2026-11-27 19:40:05
+potato disease image.jpg,Tomato___Early_blight,41.75,2026-11-28 22:33:34
+corn good leaf.jpg,Corn_(maize)___healthy,83.93,2026-11-28 23:02:18
+corn disased.jpg,Corn_(maize)___Common_rust_,72.09,2026-11-28 23:06:27
+strawberry leaf diseased.jpg,Strawberry___Leaf_scorch,92.41,2026-11-28 23:07:36
+sample image 30.jpg,Tomato___Septoria_leaf_spot,99.99,2026-11-28 23:08:23
+sample image 31.jpg,Tomato___Septoria_leaf_spot,61.62,2026-11-28 23:10:47
+sample32.jpg,Tomato___Early_blight,29.57,2026-11-28 23:15:51
+potato disease image.jpg,Tomato___Early_blight,41.75,2026-12-03 21:00:20
+grape.jpg,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),82.43,2026-12-03 21:01:35
+house.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,33.1,2026-12-03 21:03:34
+house.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,33.1,2026-12-05 19:01:23
+house.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,33.1,2026-12-05 19:29:27
+house.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,33.1,2026-12-05 19:44:46
+vehicle.jpg,Corn_(maize)___Common_rust_,65.99,2026-12-05 19:48:27
